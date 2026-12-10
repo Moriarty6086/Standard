@@ -24,4 +24,18 @@ DOMAIN-SUFFIX,epochtimes.com
 DOMAIN-SUFFIX,zaobao.com
 DOMAIN-SUFFIX,zaobao.com.sg
 
+#Schwab
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.cn
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,schwab.net
+DOMAIN-SUFFIX,tdameritrade.com
+
 #Others
