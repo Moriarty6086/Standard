@@ -1,6 +1,2 @@
 #F3
-DOMAIN,example.123.com
-#
-DOMAIN-SUFFIX,api.xmancdn.net
-DOMAIN-SUFFIX,api-flowercloud.com
-DOMAIN-SUFFIX,api-huacloud.com
+DOMAIN,example.f3.com
